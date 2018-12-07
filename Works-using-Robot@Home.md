@@ -3,5 +3,6 @@ The following works make use of Robot@Home. If you've used/are using the dataset
 | Title  | Authors  |  Affiliation  | Brief summary  |   
 |---|---|---|---|
 | [Building Multiversal Semantic Maps for Mobile Robot Operation](https://doi.org/10.1016/j.knosys.2016.12.016)  | Jose-Raul Ruiz-Sarmiento, Cipriano Galindo, Javier Gonzalez-Jimenez  | University of Málaga (Spain)  |  The dataset is used to evaluate the object recognition module integrated into a semantic mapping system |
-|   |   |   |   |
+| [Unbiasing Semantic Segmentation For Robot Perception using Synthetic Data Feature Transfer](https://arxiv.org/pdf/1809.03676.pdf)  | Jonathan C Balloch, Varun Agrawal, Irfan Essa, Sonia Chernova  | Georgia Institute of Technology  | Robot@Home is employed in the context of CNNs trained with synthetic and real data for evaluating their performance in semantic segmentation |
+| [Robust Planar Odometry Based on Symmetric Range Flow and Multiscan Alignment](https://ieeexplore.ieee.org/abstract/document/8454892)  |  Mariano Jaimez, Javier Monroy, Manuel Lopez-Antequera, Javier Gonzalez-Jimenez | University of Málaga, Technical University of Munich, University of Groningen  | The 2D geometric maps within the dataset are used to evaluate the accuracy of the proposed odometry method [(related work)](https://mediatum.ub.tum.de/doc/1399506/file.pdf)  |
 |   |   |   |   |
